@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Asynchronous task</string>
+    <string name="task_title">Asynchronous Task</string>
+    <string name="start_task">Start Task</string>
+    <string name="task_started">Task Started</string>
+    <string name="loading_text">Loading : %1$d%%</string>
+    <string name="task_completed">Task Completed</string>
+</resources>
